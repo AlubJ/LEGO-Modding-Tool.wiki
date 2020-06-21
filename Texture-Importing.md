@@ -1,3 +1,6 @@
+# TEXTURING IS BROKEN CURRENTLY
+
+
 ### The Basics of Texture Importing.
 
 To start, extract the .ghg you want to import the textures into using [ExtractPCGHG](https://www.rockraidersunited.com/files/misc/extract-pc-ghg-tool-v10683534889-r245/). Drag and drop the .ghg file on top of the ExtractPcGHG executable. Find the texture you want to edit, for example, "PC0000.dds" and you can edit this file with [paint.net](https://getpaint.net).
