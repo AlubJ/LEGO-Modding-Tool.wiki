@@ -1,5 +1,8 @@
 # TEXTURING IS BROKEN CURRENTLY
 
+[Here](https://www.youtube.com/watch?v=015cX192Ado) is a tutorial for the old method of texture importing made by Cheatster9000x.
+
+
 
 ### The Basics of Texture Importing.
 
