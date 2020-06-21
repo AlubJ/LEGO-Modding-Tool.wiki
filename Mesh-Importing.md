@@ -1,4 +1,4 @@
-### Mesh Importing
+### The Basics of Mesh Importing
 The program needs both scripts that come with the program in the same directory as the executable. The scripts can run independently from the program, but we'll get to that.
 
 The first window to open is the "Mesh Import" window, this is where you can import meshes from .ply models into the .ghg models. This is based on the "older" way of mesh importing but there is no need for hex editing.
