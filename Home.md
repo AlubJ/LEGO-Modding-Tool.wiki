@@ -7,4 +7,4 @@ Before we start, this program will only work with LEGO Star Wars The Complete Sa
 ***
 
 ### Contents
- - ![Mesh Importing](https://github.com/alubjosne/LEGO-Modding-Tool/wiki/Mesh-Importing)
+ - [Mesh Importing](https://github.com/alubjosne/LEGO-Modding-Tool/wiki/Mesh-Importing)
