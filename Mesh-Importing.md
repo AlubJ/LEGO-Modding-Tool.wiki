@@ -7,6 +7,7 @@ To do this start to finish you'll need [ExtractPCGHG](https://www.rockraidersuni
 ![](https://i.imgur.com/0vzkOyT.gif)
 
 Next, you import the model you want to replace into Blender (or any modeling software you may have) and flip the model on the x-axis by (for Blender) typing on the keyboard why the model is selecting "s x - 1", that will flip the model. You can then replace the model with your new one, by matching the rotation, scale, and position, and delete the original model. Then you want to edit the UV's of the model to be correct with the texture. And export the model to a .ply format with -z forward and y up.
+
 ![](https://i.imgur.com/LUg464m.gif)
 
 Make sure that everything you need is in the same folder together, the .ply and the .ghg need to be in the same folder.
