@@ -8,6 +8,6 @@ To use the ghg_repack.py you need to run the Command Prompt or the Window Shell.
 
 To mesh import: `python ghg_repack.py parts_swap <ghg.GHG> <Model Number> <Model Prefix>`
 
-To texture swap `python ghg_repack.py dds_swap <ghg.GHG> <dds.DDS> <Texture Number>`
+To texture swap: `python ghg_repack.py dds_swap <ghg.GHG> <dds.DDS> <Texture Number>`
 
 And that's it. Using the scripts are a bit more cumbersome than the modding program, but if you don't trust the program, you can run the python scripts instead.
