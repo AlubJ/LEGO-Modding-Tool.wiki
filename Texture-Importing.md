@@ -5,8 +5,8 @@ To start, extract the .ghg you want to import the textures into using [ExtractPC
 
 When saving the edited .dds file, make sure that it saves with a DXT1 format with Generate Mip Maps enabled, otherwise it will not work.
 
-Next, open the modding tool and click "File >> Texture Swap" and click "Open GHG" to open the .ghg file you want to replace the textures on. Click "Open DDS" to open the edited .dds file. Input the texture number and click "GO!".
-![](https://i.imgur.com/TPjdSSa.gif)
+Next, open the modding tool and click "Texture Import" and click "Open GHG" to open the .ghg file you want to replace the textures on. Click "Open DDS" to open the edited .dds file. Input the texture number and click "GO!".
+![](https://i.imgur.com/Lb5S0jz.gif)
 
 You can view the model in [Noesis](https://drive.google.com/file/d/1rIz4DjlPq-HdLFz91fPcx9w-wKk92y_Y/view).
 ![](https://i.imgur.com/SD4ICao.gif)
