@@ -12,7 +12,7 @@ Next, you import the model you want to replace into Blender (or any modeling sof
 
 Make sure that everything you need is in the same folder together, the .ply and the .ghg need to be in the same folder.
 
-Open the modding tool and click "PLY Extract" and select the .ply file that you exported. After that click "Open GHG" and open the .ghg file that you want to replace the model with, and input the model number. Click "GO!" and the new .ghg will be outputted to the same folder you inputted it in. To find any errors, consult the output log.
+Open the modding tool and click "PLY Extract" and select the .ply file that you exported or input the model prefix. After that click "Open GHG" and open the .ghg file that you want to replace the model with, and input the model number. Click "Import" and the new .ghg will be outputted to the same folder you inputted it in. To find any errors, consult the output log.
 
 NOTE: Make sure that none of the file names have spaces in. The .ply and .ghg should not have spaces in the file name, otherwise, it will break.
 ![](https://i.imgur.com/gd0Scow.gif)
