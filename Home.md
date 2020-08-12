@@ -2,9 +2,9 @@
 
 This is just a quick start guide, the program isn't too difficult to get around so the documentation isn't going to be too long.
 
-Before we start, this program will only work with LEGO Star Wars The Complete Saga, or maybe LEGO Star Wars The Original Trilogy, but The Complete Saga is more common so that's what this guide is based on.
+Before we start, this program will only work with LEGO Star Wars The Complete Saga.
 
-Also, this program needs the latest version of [Python](https://python.org) to work.
+Also, this program needs at least Python3.6 to work, which you can get [here](https://python.org).
 
 ***
 
