@@ -4,6 +4,8 @@ The program needs both scripts that come with the program in the same directory 
 The first window to open is the "Mesh Import" window, this is where you can import meshes from .ply models into the .ghg models. This is based on the "older" way of mesh importing but there is no need for hex editing.
 
 To do this start to finish you'll need [ExtractPCGHG](https://www.rockraidersunited.com/files/misc/extract-pc-ghg-tool-v10683534889-r245/). Just drag and drop the .ghg file on top of the executable in a folder somewhere and it will extract all of the models and textures from the .ghg file. You have to go through each model and find out which model number you want to replace. For example, Luke Skywalker (Jedi)'s hair model is model number 29.
+
+**Note**: You cannot replace skinned meshes, that is not possible yet, so make sure the part you are replacing isn't skinned.
 ![](https://i.imgur.com/0vzkOyT.gif)
 
 Next, you import the model you want to replace into Blender (or any modeling software you may have) and flip the model on the x-axis by (for Blender) typing on the keyboard why the model is selecting "s x - 1", that will flip the model. You can then replace the model with your new one, by matching the rotation, scale, and position, and delete the original model. Then you want to edit the UV's of the model to be correct with the texture. And export the model to a .ply format with -z forward and y up.
